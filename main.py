@@ -1,7 +1,10 @@
 """Write the dying phone's excuse to /output/entry.txt."""
 import os
 
-ENTRY = "I am at 1% because someone watched videos all day and ignored every warning I sent."
+ENTRY = (
+    "Tell the charger I meant every percent, tell the flashlight app it was "
+    "never an emergency, and bury me with my 4,000 screenshots."
+)
 
 
 def main() -> None:
