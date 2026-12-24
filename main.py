@@ -1,10 +1,7 @@
-"""Write the dying phone's excuse to /output/entry.txt."""
+"""Last Words: write the dying phone's excuse to /output/entry.txt."""
 import os
 
-ENTRY = (
-    "Tell the charger I meant every percent, tell the flashlight app it was "
-    "never an emergency, and bury me with my 4,000 screenshots."
-)
+ENTRY = "Last words: charge me like you mean it."
 
 
 def main() -> None:
